@@ -1,0 +1,200 @@
+2026-03-03 22:45:41 [INFO] DB query OK: SELECT FROM orders WHERE id=66190 (16ms)
+2026-03-03 22:45:41 [WARNING] Retry attempt 1/3 — analytics-api returned 503
+2026-03-03 22:45:42 [INFO] Session created for user_id=83592, expires in 3600s (token=f94811e025f3)
+2026-03-03 22:45:42 [INFO] User frank authenticated via JWT, user_id=31722
+2026-03-03 22:45:43 [WARNING] GET /api/orders?export=true took 6387ms — query needs optimisation
+2026-03-03 22:45:43 [INFO] POST /api/auth/login 200 64ms - user=frank ip=121.141.253.79
+2026-03-03 22:45:44 [WARNING] Rate limit warning: user_id=73867 at 81/100 req/min
+2026-03-03 22:45:44 [ERROR] JWT verification failed for user_id=80025: signature invalid (possible token tampering)
+2026-03-03 22:45:45 [INFO] DB connection acquired from pool in 8ms (8/20 active)
+2026-03-03 22:45:45 [WARNING] GET /api/orders?export=true took 4210ms — query needs optimisation
+2026-03-03 22:45:46 [INFO] Server startup complete on port 8080 (env=production, workers=4)
+2026-03-03 22:45:46 [WARNING] GC pause: 769ms, freed 358MB — consider tuning heap
+2026-03-03 22:45:47 [WARNING] Swap usage at 40%, system under memory pressure
+2026-03-03 22:45:47 [ERROR] Failed to write audit log: disk full on /var/log (inode exhaustion)
+2026-03-03 22:45:48 [ERROR] Data integrity error: checksum mismatch on payment record ord_211815
+2026-03-03 22:45:48 [INFO] User eve authenticated via JWT, user_id=25441
+2026-03-03 22:45:49 [WARNING] Disk usage at 83% on /var/data — consider cleanup
+2026-03-03 22:45:49 [ERROR] Data integrity error: checksum mismatch on payment record ord_831962
+2026-03-03 22:45:50 [INFO] DB query OK: SELECT FROM audit_log WHERE id=31004 (12ms)
+2026-03-03 22:45:50 [INFO] DB transaction committed: ord_912884 (17ms)
+2026-03-03 22:45:51 [ERROR] POST /api/auth/login 401 59ms — account locked after 5 failed attempts: user=alice
+2026-03-03 22:45:51 [ERROR] POST /api/auth/login 401 42ms — account locked after 5 failed attempts: user=henry
+2026-03-03 22:45:52 [WARNING] DB replication lag: 3853ms on replica — read queries may return stale data
+2026-03-03 22:45:52 [INFO] DB query OK: SELECT FROM products (17ms, 477 rows)
+2026-03-03 22:45:53 [ERROR] Failed to write audit log: disk full on /var/log (inode exhaustion)
+2026-03-03 22:45:53 [ERROR] DB connection failed: timeout after 30s — pool exhausted
+2026-03-03 22:45:54 [WARNING] Retry attempt 1/3 — payment-gateway returned 503
+2026-03-03 22:45:54 [INFO] DELETE /api/sessions/2f5c9489b75d 200 18ms - 79.20.39.223
+2026-03-03 22:45:55 [INFO] OAuth token refreshed for user_id=86716
+2026-03-03 22:45:55 [WARNING] Retry attempt 1/3 — email-service returned 503
+2026-03-03 22:45:56 [INFO] User carol logged out, session b0c5d0523d15 invalidated
+2026-03-03 22:45:56 [INFO] Cache miss: /api/products/16402, fetching from DB
+2026-03-03 22:45:57 [WARNING] Slow DB query: SELECT FROM payments (2622ms) — missing index?
+2026-03-03 22:45:57 [INFO] OAuth token refreshed for user_id=33540
+2026-03-03 22:45:58 [INFO] DB query OK: SELECT FROM audit_log WHERE id=79345 (6ms)
+2026-03-03 22:45:58 [INFO] GET /api/products?page=16&limit=25 200 51ms
+2026-03-03 22:45:59 [INFO] Server startup complete on port 8080 (env=production, workers=8)
+2026-03-03 22:45:59 [WARNING] Disk usage at 86% on /var/data — consider cleanup
+2026-03-03 22:46:00 [INFO] PUT /api/inventory/26334 204 87ms - 65.144.170.92
+2026-03-03 22:46:00 [WARNING] GC pause: 715ms, freed 183MB — consider tuning heap
+2026-03-03 22:46:01 [INFO] PUT /api/users/46386 204 19ms - 49.127.191.13
+2026-03-03 22:46:01 [INFO] User henry authenticated via JWT, user_id=99682
+2026-03-03 22:46:02 [WARNING] Retry attempt 2/3 — auth-provider returned 503
+2026-03-03 22:46:02 [INFO] PUT /api/payments/29375 204 10ms - 1.8.142.74
+2026-03-03 22:46:03 [INFO] DB connection acquired from pool in 4ms (11/20 active)
+2026-03-03 22:46:03 [WARNING] Heap usage at 84% (4388MB / 5120MB) — GC pressure increasing
+2026-03-03 22:46:04 [INFO] GET /api/payments/80619 200 28ms - 81.55.167.98
+2026-03-03 22:46:04 [ERROR] POST /api/auth/login 401 53ms — account locked after 5 failed attempts: user=eve
+2026-03-03 22:46:05 [INFO] Cache miss: /api/payments/11328, fetching from DB
+2026-03-03 22:46:05 [INFO] GET /api/products/48319 200 12ms - 55.190.43.162
+2026-03-03 22:46:06 [INFO] Background job completed: cleanup_expired_sessions, removed 60 records
+2026-03-03 22:46:06 [INFO] PUT /api/users/95497 204 109ms - 123.253.194.164
+2026-03-03 22:46:07 [INFO] OAuth token refreshed for user_id=66802
+2026-03-03 22:46:07 [INFO] Health check passed: db=6ms cache=3ms queue=ok
+2026-03-03 22:46:08 [ERROR] Unhandled exception in POST /api/orders: NullPointerException at OrderService.java:142
+2026-03-03 22:46:08 [WARNING] Suspicious activity: 17 failed auth attempts from 151.32.53.136 in 60s
+2026-03-03 22:46:09 [ERROR] HTTP 500: /api/inventory/29320 — analytics-api returned invalid response
+2026-03-03 22:46:09 [WARNING] Slow DB query: SELECT FROM products (1708ms) — missing index?
+2026-03-03 22:46:10 [ERROR] HTTP 504: /api/products/73089 — analytics-api returned invalid response
+2026-03-03 22:46:10 [INFO] Cache miss: /api/orders/51403, fetching from DB
+2026-03-03 22:46:11 [INFO] DB query OK: SELECT FROM orders (22ms, 376 rows)
+2026-03-03 22:46:11 [INFO] POST /api/auth/login 200 27ms - user=dave ip=108.134.27.111
+2026-03-03 22:46:12 [INFO] Cache hit: /api/orders/84292 (TTL 210s remaining)
+2026-03-03 22:46:12 [INFO] DB transaction committed: ord_101616 (19ms)
+2026-03-03 22:46:13 [INFO] DB connection acquired from pool in 2ms (11/20 active)
+2026-03-03 22:46:13 [INFO] DB transaction committed: ord_702891 (22ms)
+2026-03-03 22:46:14 [INFO] User henry authenticated via JWT, user_id=41892
+2026-03-03 22:46:14 [WARNING] Disk usage at 86% on /var/data — consider cleanup
+2026-03-03 22:46:15 [ERROR] HTTP 504: /api/search/72473 — payment-gateway returned invalid response
+2026-03-03 22:46:15 [INFO] Session created for user_id=94297, expires in 3600s (token=a20e5bb2f75f)
+2026-03-03 22:46:16 [INFO] DB transaction committed: ord_408495 (29ms)
+2026-03-03 22:46:16 [INFO] DB query OK: SELECT FROM sessions WHERE id=75934 (15ms)
+2026-03-03 22:46:17 [INFO] Session created for user_id=63047, expires in 3600s (token=9d4664622ab7)
+2026-03-03 22:46:17 [WARNING] JWT token expiring soon for user_id=45313 (expires in 130s)
+2026-03-03 22:46:18 [ERROR] JWT verification failed for user_id=90663: signature invalid (possible token tampering)
+2026-03-03 22:46:18 [INFO] Background job completed: cleanup_expired_sessions, removed 28 records
+2026-03-03 22:46:19 [INFO] DELETE /api/sessions/2ad35e2a79e3 200 18ms - 93.86.125.183
+2026-03-03 22:46:19 [INFO] Background job completed: cleanup_expired_sessions, removed 2 records
+2026-03-03 22:46:20 [INFO] Health check passed: db=4ms cache=3ms queue=ok
+2026-03-03 22:46:20 [INFO] Health check passed: db=7ms cache=1ms queue=ok
+2026-03-03 22:46:21 [ERROR] POST /api/payments 500 6657ms — analytics-api timeout, ord_880786 rolled back
+2026-03-03 22:46:21 [INFO] Session created for user_id=40131, expires in 3600s (token=26ade61f3271)
+2026-03-03 22:46:22 [INFO] Password reset email sent to dave@example.com
+2026-03-03 22:46:22 [INFO] DB transaction committed: ord_459524 (39ms)
+2026-03-03 22:46:23 [INFO] User frank logged out, session cdb6610f8550 invalidated
+2026-03-03 22:46:23 [ERROR] Unhandled exception in POST /api/orders: NullPointerException at OrderService.java:142
+2026-03-03 22:46:24 [WARNING] DB connection pool near capacity: 16/20 connections in use
+2026-03-03 22:46:24 [INFO] DB query OK: SELECT FROM orders WHERE id=77581 (10ms)
+2026-03-03 22:46:25 [INFO] PUT /api/products/89709 204 74ms - 205.95.136.182
+2026-03-03 22:46:25 [INFO] DB transaction committed: ord_673828 (25ms)
+2026-03-03 22:46:26 [WARNING] Disk usage at 87% on /var/data — consider cleanup
+2026-03-03 22:46:26 [ERROR] Max retries exceeded for payment-gateway — circuit breaker OPEN
+2026-03-03 22:46:27 [INFO] GET /api/inventory/76719 200 76ms - 174.92.201.114
+2026-03-03 22:46:27 [ERROR] DB query failed: deadlock detected on products (txn rolled back)
+2026-03-03 22:46:28 [ERROR] POST /api/payments 500 6868ms — email-service timeout, ord_606385 rolled back
+2026-03-03 22:46:28 [INFO] OAuth token refreshed for user_id=60053
+2026-03-03 22:46:29 [INFO] Password reset email sent to eve@example.com
+2026-03-03 22:46:29 [INFO] Password reset email sent to bob@example.com
+2026-03-03 22:46:30 [INFO] DB connection acquired from pool in 3ms (9/20 active)
+2026-03-03 22:46:30 [ERROR] JWT verification failed for user_id=81657: signature invalid (possible token tampering)
+2026-03-03 22:46:31 [WARNING] GC pause: 697ms, freed 554MB — consider tuning heap
+2026-03-03 22:46:31 [INFO] GET /api/products?page=3&limit=25 200 37ms
+2026-03-03 22:46:32 [INFO] POST /api/auth/login 200 45ms - user=grace ip=54.149.91.7
+2026-03-03 22:46:32 [WARNING] DB connection pool near capacity: 17/20 connections in use
+2026-03-03 22:46:33 [INFO] PUT /api/search/86579 204 83ms - 124.14.160.43
+2026-03-03 22:46:33 [INFO] Health check passed: db=4ms cache=1ms queue=ok
+2026-03-03 22:46:34 [INFO] Server startup complete on port 8080 (env=production, workers=5)
+2026-03-03 22:46:34 [INFO] Password reset email sent to alice@example.com
+2026-03-03 22:46:35 [WARNING] DB connection pool near capacity: 17/20 connections in use
+2026-03-03 22:46:35 [ERROR] Heap usage critical: 95% (4921MB / 5120MB) — OOM risk
+2026-03-03 22:46:36 [ERROR] DB replica unreachable: connection refused on replica-02:5432
+2026-03-03 22:46:36 [INFO] POST /api/auth/login 200 40ms - user=henry ip=223.82.36.245
+2026-03-03 22:46:37 [INFO] Server startup complete on port 8080 (env=production, workers=4)
+2026-03-03 22:46:37 [ERROR] Data integrity error: checksum mismatch on payment record ord_358255
+2026-03-03 22:46:38 [ERROR] Data integrity error: checksum mismatch on payment record ord_480532
+2026-03-03 22:46:38 [ERROR] DB query failed: deadlock detected on sessions (txn rolled back)
+2026-03-03 22:46:39 [INFO] POST /api/orders 201 55ms - ord_118865 ip=46.140.189.104
+2026-03-03 22:46:39 [WARNING] Upstream payment-gateway latency degraded: avg 999ms (threshold: 300ms)
+2026-03-03 22:46:40 [INFO] OAuth token refreshed for user_id=61024
+2026-03-03 22:46:40 [INFO] OAuth token refreshed for user_id=33681
+2026-03-03 22:46:41 [INFO] Cache hit: /api/orders/13744 (TTL 154s remaining)
+2026-03-03 22:46:41 [WARNING] Heap usage at 78% (3037MB / 5120MB) — GC pressure increasing
+2026-03-03 22:46:42 [INFO] POST /api/auth/login 200 28ms - user=alice ip=54.100.161.100
+2026-03-03 22:46:42 [INFO] DB query OK: SELECT FROM sessions (29ms, 157 rows)
+2026-03-03 22:46:43 [ERROR] HTTP 403: /api/inventory/56926 — email-service returned invalid response
+2026-03-03 22:46:43 [INFO] DB query OK: SELECT FROM users WHERE id=17374 (10ms)
+2026-03-03 22:46:44 [INFO] Health check passed: db=5ms cache=4ms queue=ok
+2026-03-03 22:46:44 [INFO] POST /api/auth/login 200 37ms - user=alice ip=95.147.239.207
+2026-03-03 22:46:45 [WARNING] Deprecated endpoint GET /api/v1/users called by 145.220.39.201 — use /api/v2/users
+2026-03-03 22:46:45 [WARNING] Slow DB query: SELECT FROM audit_log (2050ms) — missing index?
+2026-03-03 22:46:46 [INFO] Session created for user_id=37723, expires in 3600s (token=41e68229db15)
+2026-03-03 22:46:46 [INFO] OAuth token refreshed for user_id=41480
+2026-03-03 22:46:47 [INFO] DB query OK: SELECT FROM payments WHERE id=95340 (17ms)
+2026-03-03 22:46:47 [ERROR] POST /api/auth/login 401 47ms — account locked after 5 failed attempts: user=henry
+2026-03-03 22:46:48 [INFO] Background job completed: cleanup_expired_sessions, removed 40 records
+2026-03-03 22:46:48 [INFO] Cache hit: /api/orders/3267 (TTL 117s remaining)
+2026-03-03 22:46:49 [WARNING] DB replication lag: 1346ms on replica — read queries may return stale data
+2026-03-03 22:46:49 [WARNING] Failed login attempt for user=henry from 78.79.2.2 (attempt 4/5)
+2026-03-03 22:46:50 [WARNING] Retry attempt 2/3 — payment-gateway returned 503
+2026-03-03 22:46:50 [INFO] POST /api/orders 201 107ms - ord_578216 ip=45.247.118.73
+2026-03-03 22:46:51 [WARNING] Suspicious activity: 20 failed auth attempts from 39.40.135.80 in 60s
+2026-03-03 22:46:51 [WARNING] Slow DB query: SELECT FROM audit_log (1317ms) — missing index?
+2026-03-03 22:46:52 [WARNING] GC pause: 506ms, freed 429MB — consider tuning heap
+2026-03-03 22:46:52 [WARNING] Disk usage at 82% on /var/data — consider cleanup
+2026-03-03 22:46:53 [WARNING] Upstream email-service latency degraded: avg 1375ms (threshold: 300ms)
+2026-03-03 22:46:53 [WARNING] Heap usage at 80% (3844MB / 5120MB) — GC pressure increasing
+2026-03-03 22:46:54 [INFO] GET /api/search/39470 200 11ms - 88.211.153.114
+2026-03-03 22:46:54 [INFO] PUT /api/reports/17129 204 36ms - 3.241.56.28
+2026-03-03 22:46:55 [INFO] DB transaction committed: ord_350912 (35ms)
+2026-03-03 22:46:55 [ERROR] Max retries exceeded for cdn — circuit breaker OPEN
+2026-03-03 22:46:56 [INFO] User henry authenticated via JWT, user_id=41776
+2026-03-03 22:46:56 [WARNING] Disk usage at 87% on /var/data — consider cleanup
+2026-03-03 22:46:57 [INFO] DB connection acquired from pool in 5ms (6/20 active)
+2026-03-03 22:46:57 [INFO] DB query OK: SELECT FROM orders WHERE id=56318 (14ms)
+2026-03-03 22:46:58 [WARNING] GET /api/inventory?export=true took 5538ms — query needs optimisation
+2026-03-03 22:46:58 [WARNING] Disk usage at 83% on /var/data — consider cleanup
+2026-03-03 22:46:59 [WARNING] Failed login attempt for user=grace from 170.20.197.4 (attempt 3/5)
+2026-03-03 22:46:59 [INFO] POST /api/orders 201 168ms - ord_803243 ip=117.217.36.124
+2026-03-03 22:47:00 [ERROR] Failed to write audit log: disk full on /var/log (inode exhaustion)
+2026-03-03 22:47:00 [INFO] DELETE /api/sessions/634aeb207b7b 200 11ms - 125.167.195.227
+2026-03-03 22:47:01 [INFO] POST /api/orders 201 31ms - ord_642021 ip=222.212.251.36
+2026-03-03 22:47:01 [WARNING] GC pause: 445ms, freed 179MB — consider tuning heap
+2026-03-03 22:47:02 [INFO] Background job completed: cleanup_expired_sessions, removed 32 records
+2026-03-03 22:47:02 [INFO] PUT /api/auth/login/10527 204 52ms - 94.207.191.154
+2026-03-03 22:47:03 [INFO] Cache miss: /api/users/97298, fetching from DB
+2026-03-03 22:47:03 [ERROR] Unhandled exception in POST /api/orders: NullPointerException at OrderService.java:142
+2026-03-03 22:47:04 [INFO] DB connection acquired from pool in 4ms (3/20 active)
+2026-03-03 22:47:04 [WARNING] GET /api/auth/login?export=true took 4628ms — query needs optimisation
+2026-03-03 22:47:05 [WARNING] GET /api/products?export=true took 7213ms — query needs optimisation
+2026-03-03 22:47:05 [INFO] Background job completed: cleanup_expired_sessions, removed 31 records
+2026-03-03 22:47:06 [WARNING] Rate limit warning: user_id=89563 at 94/100 req/min
+2026-03-03 22:47:06 [WARNING] Deprecated endpoint GET /api/v1/users called by 8.36.177.198 — use /api/v2/users
+2026-03-03 22:47:07 [ERROR] Heap usage critical: 99% (4883MB / 5120MB) — OOM risk
+2026-03-03 22:47:07 [INFO] DB query OK: SELECT FROM payments WHERE id=69262 (8ms)
+2026-03-03 22:47:08 [INFO] DB connection acquired from pool in 7ms (5/20 active)
+2026-03-03 22:47:08 [WARNING] GET /api/users?export=true took 3149ms — query needs optimisation
+2026-03-03 22:47:09 [ERROR] Unhandled exception in POST /api/orders: NullPointerException at OrderService.java:142
+2026-03-03 22:47:09 [INFO] User dave authenticated via JWT, user_id=30415
+2026-03-03 22:47:10 [INFO] GET /api/auth/login/12121 200 9ms - 36.162.72.214
+2026-03-03 22:47:10 [INFO] GET /api/auth/login/68542 200 74ms - 132.182.237.155
+2026-03-03 22:47:11 [INFO] DB transaction committed: ord_124411 (26ms)
+2026-03-03 22:47:11 [INFO] OAuth token refreshed for user_id=68463
+2026-03-03 22:47:12 [INFO] DELETE /api/sessions/32a577debba7 200 27ms - 64.68.214.34
+2026-03-03 22:47:12 [INFO] Background job completed: cleanup_expired_sessions, removed 26 records
+2026-03-03 22:47:13 [WARNING] DB connection pool near capacity: 16/20 connections in use
+2026-03-03 22:47:13 [WARNING] JWT token expiring soon for user_id=86391 (expires in 127s)
+2026-03-03 22:47:14 [WARNING] Retry attempt 1/3 — auth-provider returned 503
+2026-03-03 22:47:14 [WARNING] Slow DB query: SELECT FROM audit_log (2041ms) — missing index?
+2026-03-03 22:47:15 [INFO] Background job completed: cleanup_expired_sessions, removed 22 records
+2026-03-03 22:47:15 [INFO] POST /api/auth/login 200 61ms - user=grace ip=119.73.48.46
+2026-03-03 22:47:16 [ERROR] OOM killer invoked: process worker-5 (pid 26436) terminated
+2026-03-03 22:47:16 [INFO] GET /api/products?page=3&limit=25 200 16ms
+2026-03-03 22:47:17 [INFO] DB connection acquired from pool in 4ms (14/20 active)
+2026-03-03 22:47:17 [WARNING] DB connection pool near capacity: 18/20 connections in use
+2026-03-03 22:47:18 [INFO] DB connection acquired from pool in 2ms (5/20 active)
+2026-03-03 22:47:18 [INFO] Server startup complete on port 8080 (env=production, workers=5)
+2026-03-03 22:47:19 [INFO] DB transaction committed: ord_973602 (5ms)
+2026-03-03 22:47:19 [INFO] DB query OK: SELECT FROM products WHERE id=82591 (13ms)
+2026-03-03 22:47:20 [WARNING] Suspicious activity: 18 failed auth attempts from 41.69.103.200 in 60s
+2026-03-03 22:47:20 [INFO] Server startup complete on port 8080 (env=production, workers=8)
